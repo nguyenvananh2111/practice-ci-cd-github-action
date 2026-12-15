@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App - Học CI/CD</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>📝 Todo App</h1>
+      <p id="status" class="status">Đang kết nối backend...</p>
+
+      <form id="todo-form">
+        <input id="todo-input" placeholder="Thêm việc cần làm..." />
+        <button type="submit">Thêm</button>
+      </form>
+      <p id="error" class="error"></p>
+
+      <ul id="todo-list"></ul>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
